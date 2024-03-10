@@ -16,3 +16,7 @@
 ***
 ### **`REFERENCES`**
 ### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+
+***
+### **`Reverse Engineering`**
+### - [**Сборка Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
