@@ -14,13 +14,13 @@
 ### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
 ***
-### **`REFERENCES`**
+## **`REFERENCES`**
 ### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
 ***
-### **`Reverse Engineering`**
+## **`Reverse Engineering`**
 ### - [**Сборка Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Chromium_Reverse_Engineering/)
 
 ***
-### **`ШАБЛОНЫ ПРОЕКТИРОВАНИЯ`**
+## **`ШАБЛОНЫ ПРОЕКТИРОВАНИЯ`**
 ### - [**Шаблоны**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
