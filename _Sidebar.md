@@ -19,4 +19,4 @@
 
 ***
 ### **`Reverse Engineering`**
-### - [**Сборка Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**Сборка Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Chromium_Reverse_Engineering/)
