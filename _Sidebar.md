@@ -10,3 +10,9 @@
 ### - [**Автоматизация**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Browser_Automation/)
 
 ## **`System Design:`**
+
+### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+
+***
+### **`REFERENCES`**
+### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
