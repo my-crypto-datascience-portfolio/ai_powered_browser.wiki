@@ -1,6 +1,8 @@
-## **`TASK / SOLUTION`**
+## **`AI-powered Browser `**
 
-### - [**ВСЯ ЗАДАЧА о БАНКЕ ДОНАТОВ**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/Donation_Bank_Task/)
-### - [**ССЫЛКА НА КОД (РЕШЕНИЕ)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/Donation_Bank_Code/)
+### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
-## **`ОПИСАНИЯ ФУНКЦИОНАЛА:`**
+## **`КОМПОНЕНТЫ:`**
+
+## **`System Design:`**
