@@ -4,5 +4,8 @@
 ### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
 ## **`КОМПОНЕНТЫ:`**
+### - [**AI-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**localBrowserAPI**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**Anti-Tools**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
 ## **`System Design:`**
