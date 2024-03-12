@@ -9,7 +9,7 @@
 ### - [**localBrowserAPI**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Anti-Tools**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Автоматизация**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Browser_Automation/)
-
+https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_HW_Acceleration
 ## **`System Design:`**
 
 ### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
