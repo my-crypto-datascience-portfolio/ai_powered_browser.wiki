@@ -35,3 +35,7 @@
 ***
 ## **`HW Design`**
 ### - [**HW-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
+
+***
+## **`Бизнес Задачи`**
+### - [**Мониторинги**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Monitors/)
