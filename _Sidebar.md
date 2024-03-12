@@ -28,4 +28,4 @@
 
 ***
 ## **`HW Design`**
-### - [**Шаблоны**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
+### - [**HW-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
