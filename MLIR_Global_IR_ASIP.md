@@ -1,1 +1,1 @@
-MLIR_Global_IR_ASIP
+Рассмотрим вариант создания **MLIR для AI-Browser**
