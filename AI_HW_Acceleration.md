@@ -6,7 +6,7 @@
 
 **MLIR**
 
-**R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_HW_Acceleration/MLIR_Global_IR_ASIP)
+**R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/MLIR_Global_IR_ASIP)
 
 ***
 
