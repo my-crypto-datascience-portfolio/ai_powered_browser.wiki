@@ -27,7 +27,9 @@
 ***
 ## **`ШАБЛОНЫ ПРОЕКТИРОВАНИЯ`**
 ### - [**Шаблоны**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
-
+### - [**Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Chromium_Templates/)
+### - [**C++**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_CPP_Templates/)
+### - [**Rust**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Rust_Templates/)
 ***
 ## **`HW Design`**
 ### - [**HW-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
