@@ -16,7 +16,7 @@
 ### - [**Окружение**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Environment/)
 ### - [**Алгоритмы ML**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_ML_Algorithms/)
 ### - [**Вычисления на клиенте**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Client_Side_Calculations/)
-### - [**Распределенное хранилище моделей**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**Распределенное хранилище**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/ML_Distributed_Storage/)
 
 ***
 ## **`REFERENCES`**
