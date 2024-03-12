@@ -25,3 +25,7 @@
 ***
 ## **`ШАБЛОНЫ ПРОЕКТИРОВАНИЯ`**
 ### - [**Шаблоны**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+
+***
+## **`HW Design`**
+### - [**Шаблоны**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
