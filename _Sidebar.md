@@ -2,9 +2,10 @@
 
 ### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**СБОРКА С НУЛЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 
 ## **`КОМПОНЕНТЫ:`**
-### - [**AI-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**AI-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_HW_Acceleration/)
 ### - [**localBrowserAPI**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Anti-Tools**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Автоматизация**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Browser_Automation/)
