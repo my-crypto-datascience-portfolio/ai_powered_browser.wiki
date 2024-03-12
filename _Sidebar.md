@@ -13,6 +13,7 @@
 ## **`System Design:`**
 
 ### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**Окружение**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Environment/)
 
 ***
 ## **`REFERENCES`**
