@@ -22,7 +22,7 @@
 
 ***
 ## **`REFERENCES`**
-### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Competitors/)
 
 ***
 ## **`Reverse Engineering`**
