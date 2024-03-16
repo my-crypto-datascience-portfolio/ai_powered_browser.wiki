@@ -1,6 +1,6 @@
 ## **`AI-powered Browser `**
 
-### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**МОТИВАЦИЯ ПРОЕКТА**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Бренд**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Trial_Browser_Brand/)
 ### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**СБОРКА С НУЛЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
@@ -14,7 +14,7 @@
 
 ## **`System Design:`**
 
-### - [**МОТИВАЦИЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_System_Design/)
+### - [**МОТИВАЦИЯ ДИЗАЙНА**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_System_Design/)
 ### - [**Окружение**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Environment/)
 ### - [**Алгоритмы ML**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_ML_Algorithms/)
 ### - [**Вычисления на клиенте**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Client_Side_Calculations/)
