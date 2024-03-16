@@ -1,1 +1,1 @@
-## **`Live notebook`** - **аналог Jupyter notebook**, но с поддержкой событий браузера (прямо внутри notebook'а) и доступом к удаленным LLM моделям по localBrowserAPI.
+## **`Live notebook`** - **аналог Jupyter notebook**, но с поддержкой событий браузера (прямо внутри Jupyter-подобного notebook'а) и с доступом к удаленным LLM моделям по localBrowserAPI.
