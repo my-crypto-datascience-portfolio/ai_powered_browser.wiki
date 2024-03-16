@@ -6,7 +6,7 @@
 
 ### AI-браузер – браузер для ускорения работы с AI функционалом
 
-[`Выпускной проект курсов школы OTUS`: **CPP Pro**, **NLP**, **ML Pro**, **Rust Developer Pro**, **Node.js Developer**]
+[`Выпускной проект курсов школы OTUS`: **`CPP Pro`**, **NLP**, **ML Pro**, **Rust Developer Pro**, **Node.js Developer**]
 
 ***
 ### Проблема:
