@@ -10,5 +10,10 @@
 
 **Language Models**
 
+***
+
+## **`Trial Browser` Motto**: Just try it!
+
+***
 
 ## **`Trial Browser` Logo**:
