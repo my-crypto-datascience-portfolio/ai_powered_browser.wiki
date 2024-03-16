@@ -1,4 +1,4 @@
-## **3AL** (**AI**, **Automation**, **Anti-Detect**, **Language Models**) - Trial Browser
+## **3AL** (**AI**, **Automation**, **Anti-Detect**, **Language Models**) - `Trial Browser`
 
 Основные рынки и killer-applications:
  
