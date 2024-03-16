@@ -9,3 +9,6 @@
 **Anti-Detect**, 
 
 **Language Models**
+
+
+## **`Trial Browser` Logo**:
