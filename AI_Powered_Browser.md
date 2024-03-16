@@ -6,4 +6,4 @@
 
 Браузер для автоматизации сбора, использования больших данных.
 
-**3AL** (**AI**, **Automation**, **Anti-Detect**, **Language Models**) - Trial Browser
+**3AL** (**AI**, **Automation**, **Anti-Detect**, **Language Models**) - **`Trial Browser`**
