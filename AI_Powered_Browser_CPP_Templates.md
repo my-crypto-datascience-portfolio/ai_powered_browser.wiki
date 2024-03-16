@@ -12,13 +12,14 @@
 
 **Code**: []
 
-**Подробное описание шаблона**: [[**DataWallet**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/DataWallet)]
+**Подробное описание шаблона**: [[**DataWallet в Trial-Browser**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/DataWallet)]
 
 ***
 ### **`Контейнер для КЭШ`**
 
 Оптимизация стандартного **stl-контейнера** для кэширования и поиска.
 
+**Подробное описание шаблона**: [[**Концепция кэширования в Trial-Browser**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/CPP_Templates_Cache)]
 
 ***
 ### **`Proxy`**
