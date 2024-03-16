@@ -41,6 +41,7 @@
 
 ***
 ## **`Бизнес Задачи`**
-### - [**Live Notebooks**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Live_Notebooks/)
+### - [**Live notebooks**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Live_Notebooks/)
 ### - [**Мониторинги**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Monitors/)
 ### - [**Парсинг**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Parsing/)
+### - [**Reward токены**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Reward_Tokens/)
