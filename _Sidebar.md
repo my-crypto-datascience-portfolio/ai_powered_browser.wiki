@@ -1,6 +1,6 @@
 ## **`AI-powered Browser `**
 
-### - [**МОТИВАЦИЯ ПРОЕКТА**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**МОТИВАЦИЯ ПРОЕКТА [OTUS]**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**Бренд**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Trial_Browser_Brand/)
 ### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
 ### - [**СБОРКА С НУЛЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
