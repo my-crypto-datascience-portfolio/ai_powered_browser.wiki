@@ -1,5 +1,5 @@
 
-**3AL** (AI, Automation, **Anti-Detect**, Language Models) - Browser
+### **3AL** (AI, Automation, **`Anti-Detect`**, Language Models) - `Trial Browser`
 
 ***
 
