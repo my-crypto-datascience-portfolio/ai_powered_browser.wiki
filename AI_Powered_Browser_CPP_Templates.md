@@ -12,6 +12,8 @@
 
 **Code**: []
 
+**Подробное описание шаблона**: [[**DataWallet**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/DataWallet)]
+
 ***
 ### **`Контейнер для КЭШ`**
 
