@@ -38,6 +38,7 @@
 ***
 ## **`HW Design`**
 ### - [**HW-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_HW_Design/)
+### - [**Статистический метод**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/HW_Design_Statistical_Method/)
 
 ***
 ## **`Бизнес Задачи`**
