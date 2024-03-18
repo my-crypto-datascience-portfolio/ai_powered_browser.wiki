@@ -8,7 +8,7 @@
 
 ## **MLIR**
 
-### **R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/MLIR_Global_IR_ASIP)
+- ### **R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/MLIR_Global_IR_ASIP)
 
 ***
 
@@ -16,9 +16,11 @@
 
 Рассмотрим варианты ускорения на AVX векторах
 
-### RNN ускорение на AVX-512
+- ### RNN ускорение на AVX-512
 
-### Сравнение изображений
+[**Оптимизация RNN на AVX-512**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Deep-Learning-RNN-on-AVX%E2%80%90512)
+
+- ### Сравнение изображений
 Метод **SIMD** подходит для ускорения вычислений метрик сравнения картинок. Т.е. превращения картинок в вектора с мерой похожести.
 
 Рассмотрим пример **классификации рекламных баннеров** для этой задачи.
