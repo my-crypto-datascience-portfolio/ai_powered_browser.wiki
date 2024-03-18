@@ -1,20 +1,25 @@
-### Варианты HW ускорителей для AI-браузера:
+## Варианты HW ускорителей для AI-браузера:
 - **GPU**
 - **SIMD**
 - **MLIR** (custom designed AI-chip).
 
 
-**MLIR**
+***
 
-**R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/MLIR_Global_IR_ASIP)
+## **MLIR**
+
+### **R&D**: [GIR ASIP для MLIR](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/MLIR_Global_IR_ASIP)
 
 ***
 
+## **SIMD и AVX**
 
+Рассмотрим варианты ускорения на AVX векторах
 
-**SIMD**
+### RNN ускорение на AVX-512
 
-**SIMD** подходит для ускорения вычислений метрик сравнения картинок. Т.е. превращения картинок в вектора с мерой похожести.
+### Сравнение изображений
+Метод **SIMD** подходит для ускорения вычислений метрик сравнения картинок. Т.е. превращения картинок в вектора с мерой похожести.
 
 Рассмотрим пример **классификации рекламных баннеров** для этой задачи.
 
