@@ -16,3 +16,5 @@
 ### Компоненты подмены отпечатков браузера:
 
 - **Шрифты** [[**Подмена шрифтов**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Anti_Detect_Tools_Fonts)]
+
+- **WebGL и WebGPU** [[**Подмена видеокарты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Anti_Detect_Tools_Fonts)]
