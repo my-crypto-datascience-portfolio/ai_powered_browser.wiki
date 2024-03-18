@@ -14,9 +14,9 @@
 
 ## **SIMD и AVX**
 
-Сколько векторных (SIMD) инструкций использует Chromium (Chrome) сейчас: []
+**Сколько векторных (SIMD) инструкций использует Chromium (Chrome) сейчас**: [[**Векторные инструкции в Chromium**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Chromium-and-SIMD-Instructions)]
 
-Рассмотрим варианты ускорения на AVX векторах
+Рассмотрим варианты ускорения на AVX векторах для ML
 
 - ### RNN ускорение на AVX-512
 
