@@ -49,6 +49,7 @@
 ### - [**Мониторинги**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Monitors/)
 ### - [**Парсинг**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Parsing/)
 ### - [**Языковые школы**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Language_Schools/)
+### - [**Механизмы внимания**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Attention_Mechanism/)
 
 ***
 ## **`Награды за BigData`**
