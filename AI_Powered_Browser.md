@@ -21,4 +21,4 @@
 
 ### Бизнес задачи, невозможные без AI внутри браузера
 
-- Мониторинги 
+- Мониторинги [[**Бизнес из категории мониторингов**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Monitors/)]
