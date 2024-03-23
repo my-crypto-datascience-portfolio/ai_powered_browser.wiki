@@ -10,3 +10,5 @@
 ### ACADEMIA
 
 [**Optimizing the Convolution Operation to Accelerate Deep Neural Networks on FPGA**](https://www.academia.edu/81855870/Optimizing_the_Convolution_Operation_to_Accelerate_Deep_Neural_Networks_on_FPGA?email_work_card=title)
+
+[**Accelerating Deep Neural Networks Using FPGA**](https://www.academia.edu/88162631/Accelerating_Deep_Neural_Networks_Using_FPGA)
