@@ -12,3 +12,5 @@
 [**Optimizing the Convolution Operation to Accelerate Deep Neural Networks on FPGA**](https://www.academia.edu/81855870/Optimizing_the_Convolution_Operation_to_Accelerate_Deep_Neural_Networks_on_FPGA?email_work_card=title)
 
 [**Accelerating Deep Neural Networks Using FPGA**](https://www.academia.edu/88162631/Accelerating_Deep_Neural_Networks_Using_FPGA)
+
+[**Survey on Software Tools that Implement Deep Learning Algorithms on Intel/x86 and IBM/Power8/Power9 Platforms**](https://www.academia.edu/101012877/Survey_on_Software_Tools_that_Implement_Deep_Learning_Algorithms_on_Intel_x86_and_IBM_Power8_Power9_Platforms?email_work_card=title)
