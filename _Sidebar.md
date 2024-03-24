@@ -24,6 +24,7 @@
 ***
 ## **`REFERENCES`**
 ### - [**Конкуренты**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Competitors/)
+### - [**WASM**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_WASM_References/)
 
 ***
 ## **`Reverse Engineering`**
