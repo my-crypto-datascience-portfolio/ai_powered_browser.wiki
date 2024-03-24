@@ -16,3 +16,5 @@
 [**Survey on Software Tools that Implement Deep Learning Algorithms on Intel/x86 and IBM/Power8/Power9 Platforms**](https://www.academia.edu/101012877/Survey_on_Software_Tools_that_Implement_Deep_Learning_Algorithms_on_Intel_x86_and_IBM_Power8_Power9_Platforms?email_work_card=title)
 
 [**Memory-Efficient Dataflow Inference for Deep CNNs on FPGA**](https://www.academia.edu/85590116/Memory_Efficient_Dataflow_Inference_for_Deep_CNNs_on_FPGA)
+
+[**Can FPGAs Beat GPUs in Accelerating Next-Generation Deep Neural Networks?**](https://www.academia.edu/83507683/Can_FPGAs_Beat_GPUs_in_Accelerating_Next_Generation_Deep_Neural_Networks?email_work_card=title)
