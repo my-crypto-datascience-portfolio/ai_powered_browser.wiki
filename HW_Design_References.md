@@ -24,3 +24,8 @@
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
+
+***
+### LPU
+
+[**Hardware Acceleration of Fully Quantized BERT for Efficient Natural Language Processing**](https://arxiv.org/abs/2103.02800)
