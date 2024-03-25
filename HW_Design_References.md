@@ -31,3 +31,9 @@
 [**Hardware Acceleration of Fully Quantized BERT for Efficient Natural Language Processing**](https://arxiv.org/abs/2103.02800)
 
 [**Groq LPU (Language Processing Unit) performance tested – capable of 500 tokens per second**](https://www.geeky-gadgets.com/groq-lpu-language-processing-unit-performance-tested-capable-of-500-tokens-per-second/)
+
+***
+### 2024 SOA
+[**A Survey on Hardware Accelerators for Large Language Models**](https://arxiv.org/abs/2401.09890)
+
+***
