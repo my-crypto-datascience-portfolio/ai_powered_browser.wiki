@@ -19,6 +19,8 @@
 
 [**Can FPGAs Beat GPUs in Accelerating Next-Generation Deep Neural Networks?**](https://www.academia.edu/83507683/Can_FPGAs_Beat_GPUs_in_Accelerating_Next_Generation_Deep_Neural_Networks?email_work_card=title)
 
+[**Acceleration of Deep Neural Network Training Using Field Programmable Gate Arrays**](https://www.academia.edu/98891696/Acceleration_of_Deep_Neural_Network_Training_Using_Field_Programmable_Gate_Arrays?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
