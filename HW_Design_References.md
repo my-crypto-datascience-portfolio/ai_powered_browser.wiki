@@ -21,6 +21,8 @@
 
 [**Acceleration of Deep Neural Network Training Using Field Programmable Gate Arrays**](https://www.academia.edu/98891696/Acceleration_of_Deep_Neural_Network_Training_Using_Field_Programmable_Gate_Arrays?email_work_card=title)
 
+[**Deep Learning on FPGAs: Past, Present, and Future**](https://www.academia.edu/68326432/Deep_Learning_on_FPGAs_Past_Present_and_Future?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
