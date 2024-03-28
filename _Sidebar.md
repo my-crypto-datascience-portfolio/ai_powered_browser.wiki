@@ -52,6 +52,7 @@
 ### - [**Языковые школы**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Language_Schools/)
 ### - [**Механизмы внимания**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Attention_Mechanism/)
 ### - [**Parental Controls**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Parental_Controls/)
+### - [**Децентрализованные LLM**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Decentralized_LLM/)
 
 ***
 ## **`Награды за BigData`**
