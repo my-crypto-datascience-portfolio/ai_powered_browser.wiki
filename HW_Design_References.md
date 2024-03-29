@@ -23,6 +23,8 @@
 
 [**Deep Learning on FPGAs: Past, Present, and Future**](https://www.academia.edu/68326432/Deep_Learning_on_FPGAs_Past_Present_and_Future?email_work_card=title)
 
+[**Fast Convolutional Neural Networks in Low Density FPGAs Using Zero-Skipping and Weight Pruning**](https://www.academia.edu/59895491/Fast_Convolutional_Neural_Networks_in_Low_Density_FPGAs_Using_Zero_Skipping_and_Weight_Pruning?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
