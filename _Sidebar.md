@@ -53,6 +53,7 @@
 ### - [**Механизмы внимания**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Attention_Mechanism/)
 ### - [**Parental Controls**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Parental_Controls/)
 ### - [**Децентрализованные LLM**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Decentralized_LLM/)
+### - [**Click Frauds**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Click_Fraud/)
 
 ***
 ## **`Награды за BigData`**
