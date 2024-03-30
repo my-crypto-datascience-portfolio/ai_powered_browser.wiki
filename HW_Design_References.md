@@ -25,6 +25,8 @@
 
 [**Fast Convolutional Neural Networks in Low Density FPGAs Using Zero-Skipping and Weight Pruning**](https://www.academia.edu/59895491/Fast_Convolutional_Neural_Networks_in_Low_Density_FPGAs_Using_Zero_Skipping_and_Weight_Pruning?email_work_card=title)
 
+[**Double MAC on a DSP: Boosting the Performance of Convolutional Neural Networks on FPGAs**](https://www.academia.edu/83500282/Double_MAC_on_a_DSP_Boosting_the_Performance_of_Convolutional_Neural_Networks_on_FPGAs?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
