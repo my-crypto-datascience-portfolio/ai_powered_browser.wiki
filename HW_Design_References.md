@@ -27,6 +27,8 @@
 
 [**Double MAC on a DSP: Boosting the Performance of Convolutional Neural Networks on FPGAs**](https://www.academia.edu/83500282/Double_MAC_on_a_DSP_Boosting_the_Performance_of_Convolutional_Neural_Networks_on_FPGAs?email_work_card=title)
 
+[FPGA-Based Accelerators of Deep Learning Networks for Learning and Classification: A Review](https://www.academia.edu/88021808/FPGA_Based_Accelerators_of_Deep_Learning_Networks_for_Learning_and_Classification_A_Review?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
