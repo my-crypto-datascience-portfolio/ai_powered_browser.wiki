@@ -17,6 +17,7 @@
 
 Модульное подключение LLM-моделей
 
+[**Decentralized AGI**](https://cyber.fund/content/ai)
 
 ***
   
