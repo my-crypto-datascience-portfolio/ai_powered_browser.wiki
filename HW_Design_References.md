@@ -29,7 +29,7 @@
 
 [**FPGA-Based Accelerators of Deep Learning Networks for Learning and Classification: A Review**](https://www.academia.edu/88021808/FPGA_Based_Accelerators_of_Deep_Learning_Networks_for_Learning_and_Classification_A_Review?email_work_card=title)
 
-[A Hardware Accelerator for the Inference of a Convolutional Neural network](https://www.academia.edu/79231915/A_Hardware_Accelerator_for_the_Inference_of_a_Convolutional_Neural_network?email_work_card=title)
+[**A Hardware Accelerator for the Inference of a Convolutional Neural network**](https://www.academia.edu/79231915/A_Hardware_Accelerator_for_the_Inference_of_a_Convolutional_Neural_network?email_work_card=title)
 
 ***
 
