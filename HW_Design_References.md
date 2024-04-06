@@ -31,6 +31,8 @@
 
 [**A Hardware Accelerator for the Inference of a Convolutional Neural network**](https://www.academia.edu/79231915/A_Hardware_Accelerator_for_the_Inference_of_a_Convolutional_Neural_network?email_work_card=title)
 
+[**Scaling Neural Network Performance through Customized Hardware Architectures on Reconfigurable Logic**](https://www.academia.edu/62686213/Scaling_Neural_Network_Performance_through_Customized_Hardware_Architectures_on_Reconfigurable_Logic?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
