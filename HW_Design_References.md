@@ -33,6 +33,10 @@
 
 [**Scaling Neural Network Performance through Customized Hardware Architectures on Reconfigurable Logic**](https://www.academia.edu/62686213/Scaling_Neural_Network_Performance_through_Customized_Hardware_Architectures_on_Reconfigurable_Logic?email_work_card=title)
 
+[**Fully-parallel Convolutional Neural Network Hardware**](https://www.academia.edu/116977848/Fully_parallel_Convolutional_Neural_Network_Hardware?email_work_card=title)
+
+[**CompactNet: High Accuracy Deep Neural Network Optimized for On-Chip Implementation**](https://www.academia.edu/81548466/CompactNet_High_Accuracy_Deep_Neural_Network_Optimized_for_On_Chip_Implementation?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
