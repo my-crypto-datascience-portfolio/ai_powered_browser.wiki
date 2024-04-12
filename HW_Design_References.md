@@ -59,3 +59,6 @@
 [**CNN2Gate: An Implementation of Convolutional Neural Networks Inference on FPGAs with Automated Design Space Exploration**](https://www.academia.edu/84980337/CNN2Gate_An_Implementation_of_Convolutional_Neural_Networks_Inference_on_FPGAs_with_Automated_Design_Space_Exploration?email_work_card=title)
 
 ***
+### META 2024
+
+[**Meta показали свой новый чип MTIA (Meta Training and Inference Accelerator)**](https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/)
