@@ -37,6 +37,8 @@
 
 [**CompactNet: High Accuracy Deep Neural Network Optimized for On-Chip Implementation**](https://www.academia.edu/81548466/CompactNet_High_Accuracy_Deep_Neural_Network_Optimized_for_On_Chip_Implementation?email_work_card=title)
 
+[**CNN implementation in Resource Limited FPGAs - Key Concepts and Techniques**](https://www.academia.edu/95164056/CNN_implementation_in_Resource_Limited_FPGAs_Key_Concepts_and_Techniques?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
