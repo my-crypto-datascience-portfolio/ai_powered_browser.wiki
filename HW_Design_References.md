@@ -39,6 +39,8 @@
 
 [**CNN implementation in Resource Limited FPGAs - Key Concepts and Techniques**](https://www.academia.edu/95164056/CNN_implementation_in_Resource_Limited_FPGAs_Key_Concepts_and_Techniques?email_work_card=title)
 
+[**A Framework for Generating High Throughput CNN Implementations on FPGAs**](https://www.academia.edu/36718367/A_Framework_for_Generating_High_Throughput_CNN_Implementations_on_FPGAs?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
