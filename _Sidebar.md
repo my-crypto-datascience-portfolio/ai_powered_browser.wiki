@@ -63,3 +63,6 @@
 ***
 ## **`ТЕСТЫ`**
 ### - [**Интеграция MatrixNet**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Tests_MatrixNet/)
+
+## **`AI Environment`**
+### - [**Окружение для бизнеса**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Environment_for_Business/)
