@@ -55,6 +55,7 @@
 ### - [**Parental Controls**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Parental_Controls/)
 ### - [**Децентрализованные LLM**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Decentralized_LLM/)
 ### - [**Click Frauds**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Click_Fraud/)
+### - [**Instagram Grabber**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Business_Instagram_Grabber/)
 
 ***
 ## **`Награды за BigData`**
