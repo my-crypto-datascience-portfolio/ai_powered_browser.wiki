@@ -4,7 +4,7 @@
 ### - [**Бренд**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/Trial_Browser_Brand/)
 ### - [**R&D**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Research_and_Development/)
 ### - [**ССЫЛКА НА КОД**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
-### - [**СБОРКА С НУЛЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser/)
+### - [**СБОРКА С НУЛЯ**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_Powered_Browser_Build_from_Scratch/)
 
 ## **`КОМПОНЕНТЫ:`**
 ### - [**AI-ускорители**](https://github.com/my-crypto-datascience-portfolio/ai_powered_browser/wiki/AI_HW_Acceleration/)
