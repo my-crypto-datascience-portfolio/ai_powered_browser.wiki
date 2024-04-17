@@ -41,6 +41,8 @@
 
 [**A Framework for Generating High Throughput CNN Implementations on FPGAs**](https://www.academia.edu/36718367/A_Framework_for_Generating_High_Throughput_CNN_Implementations_on_FPGAs?email_work_card=title)
 
+[**An FPGA Overlay for CNN Inference with Fine-grained Flexible Parallelism**](https://www.academia.edu/92664937/An_FPGA_Overlay_for_CNN_Inference_with_Fine_grained_Flexible_Parallelism?email_work_card=title)
+
 ***
 
 [**Machine Learning with SPIR-V**](https://github.com/lighttransport/mlspv)
