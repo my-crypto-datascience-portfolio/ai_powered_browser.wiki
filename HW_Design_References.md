@@ -68,3 +68,12 @@
 ### META 2024
 
 [**Meta показали свой новый чип MTIA (Meta Training and Inference Accelerator)**](https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/)
+
+***
+### Tensor Cores
+
+Tensor Cores are tiny cores that perform very efficient matrix multiplication.
+
+[**Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning**](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#Tensor_Cores)
+
+***
