@@ -77,3 +77,9 @@ Tensor Cores are tiny cores that perform very efficient matrix multiplication.
 [**Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning**](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#Tensor_Cores)
 
 ***
+
+### LLM inference
+
+[**How continuous batching enables 23x throughput in LLM inference while reducing p50 latenc**y](https://www.anyscale.com/blog/continuous-batching-llm-inference)
+
+***
